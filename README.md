@@ -1,5 +1,7 @@
 # Flag Lab
 
+**Live:** [devadd2105-max.github.io/Flag-Lab/](https://devadd2105-max.github.io/Flag-Lab/)
+
 A free, offline-friendly **capture-the-flag practice kit**. 26 puzzles from easy (50 points) to hard (350 points), a built-in scoreboard, and a result-code system so a club can compare scores. Everything runs in the browser: no accounts, no server, nothing to install.
 
 Made by Balamurugan Devadarshan for the Infocomm Club.
